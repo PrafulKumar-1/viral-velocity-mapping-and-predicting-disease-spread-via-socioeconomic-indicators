@@ -1,0 +1,6 @@
+pandas
+geopandas
+matplotlib
+scikit-learn
+numpy
+contextily
